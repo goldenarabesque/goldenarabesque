@@ -40,8 +40,7 @@ I build tools, games and websites, and I translate and share excerpts of old boo
   <a href="https://majhul.xyz"><b>majhul.xyz</b></a> &nbsp;·&nbsp;
   <a href="mailto:contact@majhul.xyz">contact@majhul.xyz</a> &nbsp;·&nbsp;
   <a href="https://www.tiktok.com/@gharibwalmajhul">TikTok</a> &nbsp;·&nbsp;
-  <a href="https://x.com/majhvl">X</a> &nbsp;·&nbsp;
-  <a href="https://t.me/fawaidalmajhul">Telegram</a>
+  <a href="https://x.com/majhvl">X</a>
 </p>
 
 <img src="assets/footer.svg" width="100%" alt="I can stay unknown. The work cannot.">

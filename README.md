@@ -26,9 +26,8 @@ I build tools, games and websites, and I translate and share excerpts of old boo
 `03` &nbsp;[**Maktaba Kutub**](https://maktabakutub.fr) · website. The excerpts I translate and share on TikTok, kept in full with the work, the volume and the page.<br>
 `04` &nbsp;[**Kutub**](https://kutub.fr) · book directory, in progress. Every Islamic book available in French, editions compared, and where to find them.<br>
 `05` &nbsp;[**Ocre**](https://ocre-devis.pages.dev) · web app. Free quotes and invoices for tradespeople; the client signs on screen.<br>
-`06` &nbsp;[**Aqua Electrise**](https://aqua-electrise.fr) · website. A plumber and electrician in Annecy, with a house that builds itself in 3D as you scroll.<br>
-`07` &nbsp;[**Dhikra**](https://dhikra.eu) · website, collaboration. The Qurʾān, prayer times and nearly 46,000 hadiths, in French, English and Arabic.<br>
-`08` &nbsp;[**majhul.xyz**](https://majhul.xyz) · this portfolio. A desert, some mist, and an old phone that still works.
+`06` &nbsp;[**Dhikra**](https://dhikra.eu) · website, collaboration. The Qurʾān, prayer times and nearly 46,000 hadiths, in French, English and Arabic.<br>
+`07` &nbsp;[**majhul.xyz**](https://majhul.xyz) · this portfolio. A desert, some mist, and an old phone that still works.
 
 <img src="assets/stack.svg" width="100%" alt="03 — Stack">
 

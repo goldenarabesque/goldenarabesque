@@ -6,7 +6,7 @@
 
 My name means *the unknown* in Arabic (مجهول), and that's the whole idea: no face, no name, only the work.
 
-I build tools, games and websites. I started out scripting in PAWN for SA-MP, then came Discord bots and a build tool editor for Habbo. Today it's mostly the web and Windows apps.
+I build tools, games and websites. I started out scripting in PAWN for SA-MP, then came Discord bots. Today it's mostly the web and Windows apps.
 
 I also translate excerpts of old books and share them on TikTok, kept in full on [maktabakutub.fr](https://maktabakutub.fr). Ink has crossed the centuries; I carry it from paper to the screen.
 

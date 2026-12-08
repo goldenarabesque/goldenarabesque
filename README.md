@@ -2,12 +2,17 @@
 
 <img src="assets/about.svg" width="100%" alt="01 — About">
 
-**majhul** (مجهول) is Arabic for *the unknown*.
+### Hi, I'm majhul.
 
-Ink has crossed the centuries. I carry it from paper to the screen, so that it never fades.<br>
-I build tools, games and websites, and I translate and share excerpts of old books, page by page.
+My name means *the unknown* in Arabic (مجهول), and that's the whole idea: no face, no name, only the work.
 
-> I can stay unknown. The books cannot.
+I build tools, games and websites. I started out scripting in PAWN for SA-MP, then came Discord bots and a build tool editor for Habbo. Today it's mostly the web, Windows apps and Roblox games.
+
+I also translate excerpts of old books and share them on TikTok, kept in full on [maktabakutub.fr](https://maktabakutub.fr). Ink has crossed the centuries; I carry it from paper to the screen.
+
+- **Working on:** [Swapr](https://github.com/goldenarabesque/swapr), [Kutub](https://kutub.fr) (every Islamic book available in French, in one place) and my Roblox games
+- **Ask me about:** Discord bots, Lua and Roblox, Windows tools in Go, Arabic text on the web
+- **Reach me:** [contact@majhul.xyz](mailto:contact@majhul.xyz)
 
 <img src="assets/work.svg" width="100%" alt="02 — Work">
 
